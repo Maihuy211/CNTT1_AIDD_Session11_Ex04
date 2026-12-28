@@ -1,0 +1,98 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: đặt được một lịch hợp lệ
+ok 1 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 3743.5992
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 6.1813
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 78.4833
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 4 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 111.536
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 79.3819
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 19.7959
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 67.4418
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 8 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 34.0624
+  type: 'test'
+  ...
+# Subtest: hủy các buổi còn lại từ giữa chuỗi giữ nguyên buổi trước và hủy buổi đang chọn cùng buổi sau
+ok 9 - hủy các buổi còn lại từ giữa chuỗi giữ nguyên buổi trước và hủy buổi đang chọn cùng buổi sau
+  ---
+  duration_ms: 3546.9781
+  type: 'test'
+  ...
+# Subtest: trùng một phần tuần và chọn đặt các tuần còn trống chỉ tạo tuần trống, không ghi đè lịch cũ
+ok 10 - trùng một phần tuần và chọn đặt các tuần còn trống chỉ tạo tuần trống, không ghi đè lịch cũ
+  ---
+  duration_ms: 47.0682
+  type: 'test'
+  ...
+# Subtest: tuần từng đặt nhưng đã hủy được coi là trống khi đặt chuỗi lặp mới
+not ok 11 - tuần từng đặt nhưng đã hủy được coi là trống khi đặt chuỗi lặp mới
+  ---
+  duration_ms: 93.2357
+  type: 'test'
+  location: 'C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\session11_aidd\\repos\\CNTT1_AIDD_Session11_Ex04\\tests\\weekly-booking-gaps.test.js:76:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    409 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 409
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/Admin/.gemini/antigravity/scratch/session11_aidd/repos/CNTT1_AIDD_Session11_Ex04/tests/weekly-booking-gaps.test.js:97:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 10
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5479.6908
+

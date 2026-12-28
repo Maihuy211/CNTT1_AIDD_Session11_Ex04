@@ -1,0 +1,81 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: đặt được một lịch hợp lệ
+ok 1 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 465.8595
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 15.5428
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 24.9478
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 4 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 29.6672
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 48.9911
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 333.2613
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 50.7061
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 8 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 13.5665
+  type: 'test'
+  ...
+# Subtest: hủy các buổi còn lại từ giữa chuỗi giữ nguyên buổi trước và hủy buổi đang chọn cùng buổi sau
+ok 9 - hủy các buổi còn lại từ giữa chuỗi giữ nguyên buổi trước và hủy buổi đang chọn cùng buổi sau
+  ---
+  duration_ms: 462.1271
+  type: 'test'
+  ...
+# Subtest: trùng một phần tuần và chọn đặt các tuần còn trống chỉ tạo tuần trống, không ghi đè lịch cũ
+ok 10 - trùng một phần tuần và chọn đặt các tuần còn trống chỉ tạo tuần trống, không ghi đè lịch cũ
+  ---
+  duration_ms: 43.4941
+  type: 'test'
+  ...
+# Subtest: tuần từng đặt nhưng đã hủy được coi là trống khi đặt chuỗi lặp mới
+ok 11 - tuần từng đặt nhưng đã hủy được coi là trống khi đặt chuỗi lặp mới
+  ---
+  duration_ms: 318.6425
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1421.4022
+
